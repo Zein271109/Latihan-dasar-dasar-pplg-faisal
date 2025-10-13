@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Konversi Rupiah ke Yen</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f6f8fa;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      width: 300px;
+      text-align: center;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    button {
+      margin-top: 12px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    p {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Konversi Rupiah ke Yen Jepang</h2>
+    <input type="number" id="rupiah" placeholder="Masukkan jumlah Rupiah">
+    <button onclick="konversi()">Konversi</button>
+    <p id="hasil"></p>
+  </div>
+
+  <script>
+    const KURS_YEN = 105; // ubah sesuai kurs terbaru
+
+    function konversi() {
+      const rupiah = document.getElementById('rupiah').value;
+      const yen = rupiah / KURS_YEN;
+      document.getElementById('hasil').innerText =
+        `${Number(rupiah).toLocaleString('id-ID')} Rupiah = ¥${yen.toFixed(2)} Yen`;
+    }
+  </script>
+</body>
+</html>

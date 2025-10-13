@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Konversi Rupiah ke Yen</title>
+  <script>
+    function konversiRupiahKeYen() {
+      const KURS_YEN = 105; // Ubah sesuai kurs terbaru
+      let rupiah = prompt("Masukkan jumlah dalam Rupiah:");
+      if (rupiah === null || rupiah.trim() === "") {
+        alert("Input dibatalkan atau kosong.");
+        return;
+      }
+      let yen = rupiah / KURS_YEN;
+      alert(`${Number(rupiah).toLocaleString('id-ID')} Rupiah = ¥${yen.toFixed(2)} Yen Jepang`);
+    }
+  </script>
+</head>
+<body onload="konversiRupiahKeYen()">
+</body>
+</html>
